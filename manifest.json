@@ -2,7 +2,7 @@
   "type": "preload-native",
   "name": "EnableOreUI",
   "author": "MrPokeG",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Enables the native Ore UI main menu.",
   "entry": "libEnableOreUI.so",
   "minecraft_versions": ["1.26.7*"]

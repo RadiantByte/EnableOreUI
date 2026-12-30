@@ -1,5 +1,5 @@
 set_project("EnableOreUI")
-set_version("1.0.0")
+set_version("1.0.1")
 set_allowedplats("windows", "android")
 add_rules("mode.release", "mode.debug")
 
