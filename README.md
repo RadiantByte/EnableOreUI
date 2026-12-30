@@ -1,14 +1,23 @@
 # EnableOreUI
 
-ARM64 LeviLauncher mod that enables the native `/main-menu` Ore UI route without changing other screens.
+A small native mod for Minecraft Bedrock that enables Ore UI for the `/main-menu` route only.
 
-## Build
+## Windows x64
 
-With Android NDK and xmake installed:
+Build using xmake and the Visual Studio C++ toolchain:
+
+```sh
+xmake f -p windows -a x64 -m release
+xmake
+```
+
+Load `EnableOreUI.dll` using a compatible native mod loader before the main menu initializes.
+
+## Android ARM64
+
+The original Android implementation remains unchanged. Build using xmake and Android NDK:
 
 ```sh
 xmake f -p android -a arm64-v8a -m release
 xmake
 ```
-
-Archive the built `libEnableOreUI.so` and `manifest.json` at the ZIP root with extension `.levipack`.
